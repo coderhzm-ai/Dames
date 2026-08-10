@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Dames Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="menu">
+  <h1>Jeu de Dames</h1>
+  <div class="menuBox">
+    <button onclick="start2P()">Deux joueurs</button>
+    <button onclick="startAI('easy')">IA Facile</button>
+    <button onclick="startAI('medium')">IA Moyenne</button>
+    <button onclick="startAI('hard')">IA Difficile</button>
+  </div>
+</div>
+
+<div id="game" hidden>
+  <div class="topBar">
+    <button onclick="backMenu()">Menu</button>
+    <span id="status"></span>
+  </div>
+  <div id="board"></div>
+</div>
+
+<script src="game.js"></script>
+<script src="rules.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
